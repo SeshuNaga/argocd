@@ -1,0 +1,14 @@
+apiVersion: v1
+data:
+  application-seshu.properties: |
+    ########## Service specification #################
+    server.port=8080
+    
+
+  application.properties: |-
+    spring.profiles.active=seshu
+    
+kind: ConfigMap
+metadata:
+  name: fastapi-config
+  namespace: default
